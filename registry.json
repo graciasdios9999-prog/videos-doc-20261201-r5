@@ -1,0 +1,35 @@
+{
+  "made": "2026-12-01",
+  "themes": [
+    {
+      "file": "ia-pulpo-mimico-2026.mp4",
+      "title": "2026: El pulpo que roba siluetas ajenas",
+      "thumb": "ROBA SILUETAS",
+      "voice": "es-MX-DaliaNeural",
+      "duration_s": 211.67000000000002,
+      "bytes": 27324823,
+      "words": 541,
+      "images": 35
+    },
+    {
+      "file": "refugio-betel-2026.mp4",
+      "title": "2026: Durmió sobre una piedra y el lugar no estaba vacío",
+      "thumb": "LUGAR LLENO",
+      "voice": "es-MX-JorgeNeural",
+      "duration_s": 230.59,
+      "bytes": 35485927,
+      "words": 580,
+      "images": 62
+    },
+    {
+      "file": "anatomia-hipo-2026.mp4",
+      "title": "2026: Ese hip no sale de la garganta",
+      "thumb": "NO ES GARGANTA",
+      "voice": "es-CO-SalomeNeural",
+      "duration_s": 230.07999999999998,
+      "bytes": 28087100,
+      "words": 575,
+      "images": 60
+    }
+  ]
+}
